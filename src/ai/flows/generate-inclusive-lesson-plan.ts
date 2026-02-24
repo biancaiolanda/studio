@@ -48,7 +48,7 @@ Crie uma aula sobre o tema: "{{{lessonTopic}}}" para a turma "{{{schoolGrade}}}"
 
 A turma possui os seguintes alunos com necessidades específicas:
 {{#each students}}
-- Nome: {{{name}}}, Necessidades: {{{needsTags.join ", "}}}
+- Nome: {{{name}}}, Necessidades: {{#each needsTags}}{{{this}}}{{#unless @last}}, {{/unless}}{{/each}}
 {{/each}}
 
 Por favor, gere uma resposta em formato JSON contendo as seguintes chaves:
